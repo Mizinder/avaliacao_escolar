@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NotasEscola - Sistema de Avaliação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 NotasEscola</h1>
+            <p>Sistema Moderno de Avaliação de Notas</p>
+        </div>
+
+        <div class="content">
+            <div id="home" class="hidden">
+                <div class="features">
+                    <div class="feature">
+                        <h3>📈 Acompanhamento</h3>
+                        <p>Acompanhe o desempenho dos alunos em tempo real</p>
+                    </div>
+                    <div class="feature">
+                        <h3>🔒 Seguro</h3>
+                        <p>Dados protegidos e acesso restrito por perfil</p>
+                    </div>
+                    <div class="feature">
+                        <h3>⚡ Rápido</h3>
+                        <p>Interface intuitiva e fácil de usar</p>
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button class="btn-primary" onclick="showLogin()">Entrar</button>
+                    <button class="btn-secondary" onclick="showRegister()">Criar Conta</button>
+                </div>
+            </div>
+
+            <div id="login" class="hidden">
+                <h2 style="text-align: center; margin-bottom: 20px;">Login</h2>
+                <div class="login-form">
+                    <div class="form-group">
+                        <label>Email:</label>
+                        <input type="email" id="loginEmail" placeholder="seu@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Senha:</label>
+                        <input type="password" id="loginPassword" placeholder="••••••••">
+                    </div>
+                    <div class="buttons">
+                        <button class="btn-primary" onclick="handleLogin()">Entrar</button>
+                        <button class="btn-secondary" onclick="showHome()">Voltar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="dashboard" class="hidden">
+                <h2 style="text-align: center; margin-bottom: 20px;">Dashboard - Bem-vindo, <span id="user-name"></span></h2>
+                <div class="features">
+                    <div class="feature">
+                        <div id="students-list"></div>
+                    </div>
+                    <div class="feature">
+                        <div id="subjects-list"></div>
+                    </div>
+                    <div class="feature">
+                        <div id="grades-list"></div>
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button class="btn-secondary" onclick="logout()">Sair</button>
+                </div>
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
